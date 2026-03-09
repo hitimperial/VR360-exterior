@@ -1,0 +1,39 @@
+#: locale=en
+
+## Tour
+
+### Description
+tour.description = "SECTION ARCHTIECTURE" sh.p.k
+
+### Title
+tour.name = "SECTION ARCHTIECTURE" sh.p.k
+
+## Media
+
+### Title
+map_B9754DEF_B440_FE33_41DC_722997F47E13.label = Baza 3D copy
+panorama_02F50F57_0EE0_C189_41A2_7E3C9E73E030.label = 1_01 copy
+panorama_0410FE13_0EE3_C389_419C_FB84F8C1A845.label = 2_08 copy
+panorama_041183C0_0EE3_C088_41A8_A1D556490F40.label = 2_10 copy
+panorama_041190A9_0EE3_C099_41A1_6F72C482D087.label = 2_09 copy
+panorama_04123C0A_0EE0_C79B_41A3_9454C362BCB7.label = 1_03 copy
+panorama_04129F21_0EE0_4189_41AD_696B1C949A05.label = 1_04 copy
+panorama_0412A909_0EE0_4199_41A5_0C52B1C8CE3A.label = 2_07 copy
+panorama_0412C3C2_0EE0_408B_4141_858C42CAED3C.label = 1_05 copy
+panorama_0417B97B_0EE0_C079_418D_DE1685A6B2B6.label = 1_02 copy
+panorama_A4FDA0A9_AF8D_B312_41DA_DEA586CDCA73.label = • 3 VR copy
+video_405B57D5_501A_4D2C_41D2_BC56D0A55379.label = 04. Daakon VR - 5sec
+video_40AC9BF2_5036_44E5_41B0_FD748D7986B1.label = My Video1
+video_40E03413_501A_4324_41CA_3FB30456E562.label = 03. Daakon VR - 5sec
+video_493F4736_502E_4D6C_41BD_85BC48A4EF1D.label = 01. Vuola - 5 sec
+video_4A03EA1A_501E_4724_41C5_9DF160816008.label = 02. Fitorja 2 - 5 sec
+video_562D1CF4_47B3_A0AA_41BE_A365E659003F.label = 02. Video piktura - vers 2
+video_5E0BEE9C_5015_DF5D_41D2_A2317CDA3A24.label = 01. Daakon VR - 5sec
+video_5F3471DC_501A_C4DC_41BB_38AEA7894F45.label = 02. Daakon VR - 5sec
+video_70CB24AD_5036_C37C_41CD_B01DA9E14750.label = PANAIRI Virtual 360 - Video me zerim - shpjegimi
+
+## Action
+
+### URL
+LinkBehaviour_A2367CA9_AF8F_B313_41C9_7768D93DF4B3.source = www.section-architecture.com
+LinkBehaviour_A30E6311_AF8F_B533_41C0_B62177FB6D2C.source = www.hitimperial.com
